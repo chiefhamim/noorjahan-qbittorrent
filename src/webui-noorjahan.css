@@ -321,3 +321,9 @@ html .filterTitle img {
     order: 2;
     width: 16px;
 }
+
+/* let cells inherit .unselectable, as in the stock Web UI:
+   Shift/Ctrl+click selects rows, not their text */
+.dynamicTable td {
+    user-select: auto;
+}
