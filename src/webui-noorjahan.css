@@ -280,20 +280,20 @@ html #transferList .dynamicTable thead th {
     --vg-dlstall-chunk: #26384F;
 }
 
+/* The row sets the colour and the cells read it. A `tr:has(...) td` rule made Chromium
+   recalculate every cell of the list on each update (issue #18, found by Serms1999). */
 html #transferList .dynamicTable tr:has(.stateDownloading) {
     --vg-chunk: var(--vg-dl-chunk);
-}
-
-html #transferList .dynamicTable tr:has(.stateDownloading) td {
-    color: var(--vg-dl-text);
+    --vg-row-text: var(--vg-dl-text);
 }
 
 html #transferList .dynamicTable tr:has(.stateStalledDL) {
     --vg-chunk: var(--vg-dlstall-chunk);
+    --vg-row-text: var(--vg-dlstall-text);
 }
 
-html #transferList .dynamicTable tr:has(.stateStalledDL) td {
-    color: var(--vg-dlstall-text);
+html #transferList .dynamicTable td {
+    color: var(--vg-row-text, var(--color-text-default));
 }
 
 /* ------------------------------------------------------------ type */

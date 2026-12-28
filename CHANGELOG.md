@@ -3,6 +3,21 @@
 All notable changes to Noorjahan for qBittorrent are documented here.
 Download the latest release at [noorjahan.hamim2964.workers.dev](https://noorjahan.hamim2964.workers.dev/#download).
 
+## 1.3.4
+Web UI only. The desktop themes are the same files as 1.3.2.
+
+Every fix here was found by [@Serms1999](https://github.com/Serms1999), who reported each one with measurements and screenshots and wrote two of the fixes.
+- **Fixed: the Web UI on qBittorrent 5.3.** Reported in [#17](https://github.com/chiefhamim/noorjahan-qbittorrent/issues/17). qBittorrent 5.3 renamed a few settings and the Web UI still used the old names. It now uses whichever names the running qBittorrent has, so 5.2 works as before.
+  - **Options → Downloads:** *Copy .torrent files to* and *Copy .torrent files for finished downloads to* came up ticked with `undefined` as the folder, and changes weren't saved.
+  - **Options → Downloads → Email notification:** the secure connection setting always came up off and wasn't saved. On 5.3 it is now a list (None, STARTTLS, SMTPS), as in qBittorrent itself.
+  - **Add Torrent:** *Skip hash check* did nothing on 5.3, so the files were checked anyway.
+  - **Limit share ratio:** on 5.3 the dialog stayed open and saved nothing. Found while checking the report.
+- **Fixed: slow torrent list in Chrome, Edge and Brave with many torrents.** Reported in [#18](https://github.com/chiefhamim/noorjahan-qbittorrent/issues/18), with the fix. With 2,000 torrents, every change in the list took about 310 ms to draw; it now takes about 40 ms. Nothing looks different.
+- **Fixed in Firefox: small dots at the left edge of the sidebar filters.** Fix by [@Serms1999](https://github.com/Serms1999) in [#14](https://github.com/chiefhamim/noorjahan-qbittorrent/pull/14).
+- **Fixed in Firefox: Shift+click and Ctrl+click on rows also highlighted the text in the cells.** Fix by [@Serms1999](https://github.com/Serms1999) in [#16](https://github.com/chiefhamim/noorjahan-qbittorrent/pull/16). Selecting rows no longer selects their text, the same as qBittorrent's own Web UI.
+- Checked on qBittorrent 5.2.4 and 5.3.2, in Edge and Firefox. Compared with 1.3.3, every cell of the torrent list keeps the same colours and size in Light and Dark, and the checkboxes and drag selection behave the same.
+- Not in this release: the options that are new in qBittorrent 5.3 are not in the Options dialog yet.
+
 ## 1.3.3
 Web UI only. The desktop themes are the same files as 1.3.2.
 - **New: checkboxes for selecting several torrents.** Requested by [@sunilnc](https://github.com/sunilnc) in [#12](https://github.com/chiefhamim/noorjahan-qbittorrent/issues/12). Each row of the torrent list starts with a checkbox.

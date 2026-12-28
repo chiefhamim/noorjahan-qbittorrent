@@ -9,7 +9,7 @@ Light and Dark · Regular and Compact · a matching Web UI
 
 <br>
 
-[![Version](https://img.shields.io/badge/version-1.3.3-1D786B?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.3.4-1D786B?style=flat-square)](CHANGELOG.md)
 [![qBittorrent](https://img.shields.io/badge/qBittorrent-4.6%2B-55514C?style=flat-square)](https://www.qbittorrent.org)
 [![Web UI](https://img.shields.io/badge/Web%20UI-5.2%2B-55514C?style=flat-square)](https://noorjahan.hamim2964.workers.dev/#webui)
 [![License](https://img.shields.io/badge/license-GPL--2.0-55514C?style=flat-square)](LICENSE)
@@ -152,7 +152,7 @@ From 1.3.2 the theme files carry their version (`Noorjahan-Light-1.3.2.qbtheme`,
 | | Works on | Looks best on | Platform |
 | :-- | :-- | :-- | :-- |
 | **Desktop theme** | qBittorrent **4.6.0** and newer | 5.0.1 and newer | Windows 10 & 11, with or without Inter |
-| **Web UI** | qBittorrent **5.2.0** and newer | 5.2.x and 5.3.0 | Windows & Linux, tested on qBittorrent-nox on a Raspberry Pi 4 |
+| **Web UI** | qBittorrent **5.2.0** and newer | 5.2.x and 5.3.x | Windows & Linux, tested on qBittorrent-nox on a Raspberry Pi 4 |
 
 <details>
 <summary><b>How these were tested, and what older versions miss</b></summary>
